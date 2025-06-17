@@ -38,8 +38,8 @@ Ahora si, iniciamos el proyecto de Laravel con `php artisan serve`
 Estos son los pasos de código dados para crear este proyecto desde cero (para tener una referencia de cada operacion)
 
 * [Paso 1: Crear Modelo y Migraciones](https://github.com/3MJ-2025/Ejemplo-Laravel/wiki/Paso-1:-Crear-Modelo-y-migraciones)
-* [Paso 2: Crear controlador de Bebidas, y una vista para listar todas las bebidas](tutorial/paso2.md)
-* [Paso 3: Agregar alta de bebidas, en vista y controlador](tutorial/paso3.md)
-* [Paso 4: Agregar vista de detalles de bebida](tutorial/paso4.md)
-* [Paso 5: Agregar baja lógica de bebidas](tutorial/paso5.md)
-* [Paso 6: Agregar edición de bebidas](tutorial/paso6.md)
+* [Paso 2: Crear controlador de Bebidas, y una vista para listar todas las bebidas](https://github.com/3MJ-2025/Ejemplo-Laravel/wiki/Paso-2:-Crear-controlador-de-Bebidas,-y-una-vista-para-listar-todas-las-bebidas)
+* [Paso 3: Agregar alta de bebidas, en vista y controlador](https://github.com/3MJ-2025/Ejemplo-Laravel/wiki/Paso-3:-Agregar-alta-de-bebidas,-en-vista-y-controlador)
+* [Paso 4: Agregar vista de detalles de bebida](https://github.com/3MJ-2025/Ejemplo-Laravel/wiki/Paso-4:-Agregar-vista-de-detalles-de-bebida)
+* [Paso 5: Agregar baja lógica de bebidas](https://github.com/3MJ-2025/Ejemplo-Laravel/wiki/Paso-5:-Agregar-funcionalidad-de-eliminar-una-Bebida)
+* [Paso 6: Agregar edición de bebidas](https://github.com/3MJ-2025/Ejemplo-Laravel/wiki/Paso-6:-Agregar-edici%C3%B3n-de-bebidas)
